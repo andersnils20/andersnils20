@@ -81,13 +81,13 @@ Neue KI-Entwicklungen erscheinen täglich – das Wissen daraus geht schnell ver
 flowchart LR
     A[Link teilen<br/>per Telegram] --> B[Input-Agent<br/>fasst zusammen]
     B --> C[Wissensdatenbank]
-    C --> D[Wochenbericht<br/>freitags als PDF]
+    C --> D[Wochenbericht<br/>freitags oder per /bericht]
 ```
 
 | Agent | Was er tut |
 |---|---|
 | Input-Agent | fasst geteilte KI-News sofort zusammen und legt sie strukturiert ab |
-| Wochenbericht | erstellt jeden Freitag automatisch eine Zusammenfassung als gestaltetes PDF |
+| Wochenbericht | erstellt jeden Freitag automatisch eine Zusammenfassung als gestaltetes PDF, auf Abruf jederzeit per `/bericht` |
 
 *n8n · Telegram · Google Sheets · in Erweiterung: Zusammenfassung von YouTube-Videos*
 
